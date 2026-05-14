@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sign Up Form</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Background Image */
+            background: url('./assets/demon.jpg')
+            no-repeat center center/cover;
+              background-size: cover;      /* Scales image to fill container */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat;/* Prevents the image from tiling */
+
+            
+           
+        }
+
+        .container{
+            width: 350px;
+            padding: 40px;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            color: white;
+        }
+
+        .container h1{
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        label{
+            font-size: 14px;
+        }
+
+        input{
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            margin-bottom: 18px;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input[type="submit"]{
+            background: #ff6b6b;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover{
+            background: cyan;
+            transform: scale(1.03);
+        }
+
+        input[type="reset"]{
+            background: #f15ca4;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="reset"]:hover{
+            background: #47ff47;
+            transform: scale(1.03);
+        }
+
+        ::placeholder{
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Sign Up</h1>
+
+        <form>
+
+            <label for="username">Username</label>
+            <input 
+                type="text" 
+                id="username" 
+                name="username"
+                placeholder="Enter your username"
+            >
+
+            <label for="email">Email</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email"
+                placeholder="Enter your email"
+            >
+
+            <label for="password">Password</label>
+            <input 
+                type="password" 
+                id="password" 
+                name="password"
+                placeholder="Enter your password"
+            >
+
+            <input type="submit" value="Sign Up">
+             <input type="reset" value="Reset">
+
+
+        </form>
+    </div>
+
+</body>
+</html>

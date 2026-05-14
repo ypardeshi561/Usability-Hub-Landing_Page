@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Website</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: content-box;
+        }
+        a:link{
+            color: white;
+            text-decoration: none;
+        }
+        a:active{
+            color: white;
+            text-decoration: none;
+        }
+        a:visited{
+            color: white;
+            text-decoration: none;
+        }
+       
+        body{
+
+            background-image:
+            url("https://wallpapers.com/images/hd/dark-gaming-3840-x-2160-wallpaper-r8w3capidpuh3hfa.jpg");
+            
+            background: opacity 0.4;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            background-attachment: fixed;
+            background-color: rgb(#0d3b66);
+            width: 100%;
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+        }
+
+        /* Navbar */
+
+        .box{
+
+            width: 100%;
+            height: 120px;  
+            display: flex;
+            flex-direction: row;
+
+            justify-content: space-around;
+            align-items: center;
+
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .box img{
+
+            width: 120px;
+            height: 100px;
+        }
+
+        .box p{
+
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .box p:hover{
+
+            color: gold;
+        }
+
+        /* Content */
+
+        .pcontainer{
+
+            width: 40%;
+
+            margin-left: 70px;
+            margin-top: 70px;
+
+            line-height: 1.5;
+        }
+
+        .pcontainer h1{
+
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .pcontainer p{
+
+            font-size: 30px;
+            text-align: justify;
+
+            margin-bottom: 30px;
+        }
+
+        /* Button */
+
+        .btn{
+
+            width: 180px;
+            height: 55px;
+
+            border: none;
+            border-radius: 8px;
+
+            background-color: gold;
+            color: black;
+
+            font-size: 22px;
+            font-weight: bold;
+
+            cursor: wait;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+
+            background-color: white;
+            transform: scale(1.1);
+        }
+
+
+.aboutcontainer{
+
+    margin-top: 160px;
+    margin-left: 50px;
+
+    width: 90%;
+    height: 500px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: rgba(0,0,0,0.1);
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.aboutcontainer:hover{
+
+    background-color: rgba(0,0,0,0.9);
+
+    transition: 0.4s;
+}
+
+.abouttext{
+
+    width: 45%;
+    text-align: justify;
+}
+
+.abouttext h1{
+
+    font-size: 50px;
+    margin-bottom: 25px;
+
+    color: gold;
+        text-shadow: 0px 0px 15px gold;
+
+}
+
+.abouttext p{
+
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.img1,
+.img2{
+
+    width: 300px;
+    height: 430px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: 0.4s;
+}
+
+.img1:hover,
+.img2:hover{
+
+    transform: scale(1.1);
+}
+
+.gamecontainer{
+
+    margin-top: 0px;
+    margin-left: 50px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-around;
+    align-items: center;
+
+    width: 90%;
+    padding: 20px;
+
+   
+
+    gap: 30px;
+}
+
+.items{
+
+    border: 2px solid white;
+    height: 500px;
+    width: 320px;
+
+    overflow-y: scroll;
+
+    border-radius: 15px;
+
+    background-color: rgba(0,0,0,0.7);
+
+    color: white;
+
+    position: relative;
+}
+
+/* Sticky Image */
+
+.items img{
+
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+    padding: 10px;
+
+    box-sizing: border-box;
+
+    background-color: black;
+}
+
+/* Paragraph */
+
+.items p{
+
+    padding: 15px;
+
+    text-align: justify;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 20px;
+
+    line-height: 1.5;
+}
+
+/* Button Center */
+
+.items .orderbtn{
+
+    display: block;
+
+    margin: 20px auto;
+
+    width: 170px;
+    height: 55px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: radial-gradient(circle,goldenrod,white);
+    color: black;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 2s;
+}
+
+.orderbtn:hover{
+
+    background: radial-gradient(circle,white,goldenrod);
+
+    transform: scale(1.08);
+}
+
+/* Optional Scrollbar */
+
+.items::-webkit-scrollbar{
+
+    width: 3px;
+}
+
+/* .items::-webkit-scrollbar-thumb{
+
+    background-color: gold;
+
+    border-radius: 10px;
+} */
+
+.items h2{
+
+    padding-top: 15px;
+
+    text-align: center;
+
+    font-size: 32px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: gold;
+
+    letter-spacing: 1px;
+        text-decoration: dashed underline;
+}
+
+.gameheading{
+
+    margin-top: 280px;
+
+    text-align: center;
+
+    font-size: 70px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: gold;
+
+    letter-spacing: 3px;
+
+    text-shadow: 0px 0px 15px gold;
+
+}
+
+.aboutheading{
+
+    margin-top: 50px;
+
+    text-align: center;
+
+    font-size: 70px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: gold;
+
+    letter-spacing: 3px;
+
+    text-shadow: 0px 0px 15px gold;
+}
+
+
+
+.gallerycontainer{
+
+    margin-top: 60px;
+    margin-left: 50px;
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    width: 90%;
+    padding: 20px;
+
+   
+    border: 2px solid white;
+
+    gap: 30px;
+    transition: 2s;
+    
+}
+
+.gallerycontainer img{
+   height: 300px;
+   width: 300px;
+   border: 2px solid white;
+   border-radius: 15px;
+}
+
+.gallerycontainer img:hover{
+transform: scale(1.04);
+}
+
+.gallerycontainer .img_gal{
+    height: 500px;
+    width: 300px;
+}
+
+.gallerycontainer:hover{
+    background-color: rgba(0,0,0,0.7);
+}
+
+
+
+.fixedbox{
+    position: fixed;
+    right:0;
+    bottom: 0;
+    z-index: 100;
+}
+.fixedbox img{
+    height: 80px;
+    width: 160px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+.formheading{
+
+    margin-top: 150px;
+
+    text-align: center;
+
+    font-size: 70px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: red;
+
+    letter-spacing: 3px;
+
+    text-shadow: 0px 0px 15px red;
+}
+
+.purchaseform{
+
+    width: 450px;
+
+    margin: 60px auto;
+
+    padding: 40px;
+
+    background-color: rgba(0,0,0,0.2);
+
+    border: 2px solid red;
+
+    border-radius: 20px;
+
+    box-shadow: 0px 0px 20px red;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+.purchaseform:hover{
+        background-color: rgba(0,0,0,0.8);
+
+}
+
+.purchaseform label{
+
+    display: block;
+
+    margin-top: 15px;
+
+    margin-bottom: 8px;
+
+    font-size: 22px;
+
+    color: white;
+}
+
+.purchaseform input,
+.purchaseform select{
+
+    width: 100%;
+
+    height: 45px;
+
+    padding-left: 10px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    outline: none;
+}
+
+.purchaseform .submitbtn{
+
+    width: 100%;
+
+    height: 55px;
+
+    margin-top: 30px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: radial-gradient(circle, red, darkred);
+
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.4s;
+}
+
+.purchaseform .submitbtn:hover{
+
+    transform: scale(1.03);
+
+    background: radial-gradient(circle, darkred, red);
+}
+
+
+
+.foot{
+    margin-left: 40px;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    height: 250px;
+    background-color: rgba(0, 0, 0,0.4);
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    
+}
+.foot .items{
+width: 30%;
+height: 100%;
+gap: 15px;
+float: right;
+justify-content: center;
+align-self: center;
+border: 0px solid none;
+text-align: center;
+line-height: 1.8;
+font-size: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.foot img{
+    padding-right: 10px;
+    width: 25%;
+    height: 100%;
+    float: left;
+}
+
+    </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+    <div class="box">
+
+        <img src="https://i.pinimg.com/originals/46/30/35/4630358b54961417c314307adf8d538e.png" alt="logo picture">
+
+        <a href="#home"><p>Home</p></a>
+        <a href="#about"><p>About</p></a>
+        <a href="#games"><p>Games</p></a>
+        <a href="#gallery"><p>Gallery</p></a>
+        <a href="#contact"><p>Contact</p> </a>
+
+    </div>
+
+    <div class="fixedbox">
+        <img src="https://infobeans.ai/wp-content/uploads/Screenshot-from-2025-04-10-15-31-06.png" alt="">
+    </div>
+
+    <!-- Content -->
+
+<section id="home">
+      
+        <div class="pcontainer">
+
+        <h1>Welcome to Our Site</h1>
+
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+            Optio iure alias quas, tempore suscipit labore ratione
+            officiis numquam! Minus itaque iste, ipsum dignissimos
+            nesciunt quisquam aliquid consequatur in et quis?
+        </p>
+
+        <button class="btn">Book Now</button>
+
+    </div>
+</section>
+
+
+    <section id="about" class="aboutcontainer">
+        
+    <img class="img1"
+    src="https://i.pinimg.com/1200x/b0/7a/ec/b07aec12e089c372853b978c5eb0c761.jpg"
+    alt="">
+
+    <div class="abouttext">
+       <h1 class="aboutheading">About Us</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+            Sint nemo sit exercitationem nobis aliquam vitae ducimus
+            ab tempore neque amet perspiciatis cumque quibusdam velit
+            voluptatem illum, odio ea at ex!
+
+            <br><br>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Laudantium, in illum facere totam ratione exercitationem
+            iure nobis sit qui similique pariatur cupiditate repellat
+            harum eaque ea obcaecati aliquam repudiandae sequi?
+        </p>
+
+    </div>
+
+    <img class="img2"
+    src="https://wallpapercave.com/wp/wp12197346.jpg"
+    alt="">
+
+</section>
+
+
+<h1 class="gameheading">Game Library</h1>
+
+<section class="gamecontainer" id="games">
+        
+       <div class="items">
+        <img src="https://assets-prd.ignimgs.com/2022/01/07/god-of-war-3-button-1641590938804.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+    <div class="items">
+        <img src="https://4kwallpapers.com/images/wallpapers/blades-of-fire-key-7680x4320-21672.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+     <div class="items">
+        <img src="https://4kwallpapers.com/images/wallpapers/watch-dogs-legion-playstation-5-playstation-4-xbox-series-x-3840x2160-1825.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+     <div class="items">
+        <img src="https://images4.alphacoders.com/115/thumb-1920-1151718.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+       <div class="items">
+           <img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:376/h:212/q:75/https://bleedingcool.com/wp-content/uploads/2021/09/For-Honor-Year-5-Season-3.jpg" alt="">
+           <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+    <div class="items">
+        <img src="https://images.wallpapersden.com/image/download/star-wars-outlaws-4k-gaming-poster_bmVsZ2aUmZqaraWkpJRobWllrWdma2U.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+
+
+    <div class="items">
+        <img src="https://w0.peakpx.com/wallpaper/876/1012/HD-wallpaper-new-world-2022-video-game-poster.jpg" alt="">
+        <h2>Title</h2>
+        <p>Lorem Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi iure reiciendis, veritatis velit nihil, odio doloremque accusamus sapiente laboriosam odit ducimus, provident cupiditate! Alias dolore ipsam quasi, molestiae adipisci inventore. ipsum dolor sit amet consectetur adipisicing elit. Quam alias, ipsum quas illum, cum tempore sunt reprehenderit cumque consequatur officiis explicabo totam fugit. Fugit itaque reprehenderit magni dolorum non corrupti!</p>    
+         <button class="orderbtn">order now!</button>
+    </div>
+</section>
+
+
+<h1 class="gameheading">Gallery</h1>
+
+<section class="gallerycontainer" id="gallery">
+
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eG45Ym1ydWhjczd4aTgzZWxrczJmamo4bXk4aGZwdDZidzAxbWduaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CI2Yn6JwPwSrWjcvwT/giphy.gif" alt="">
+<img class="img_gal" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnBsOWwzOHQwMmQxbDhnMnEwOHB0MHg4eHM5eWIxMzBzMXo4OGFxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vpCS29FSOQgLZrjwHO/giphy.gif" alt="">
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXY4ZmlnY2E2b2VrZ3h1djZ6ZXkxbGpja3B3cTVoanR6M2IxNmFtdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/YAmXNVc2ykd6h8Y3Cx/giphy.gif" alt="">
+<img class="img_gal" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXY4ZmlnY2E2b2VrZ3h1djZ6ZXkxbGpja3B3cTVoanR6M2IxNmFtdCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xiEUIhXadorPr9tait/giphy.gif" alt="">
+<img class="img_gal" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Ynh5YWJkY2kzdGZxYnZ3OGNnYm4yaGJmZmttdmV3NDd4dWx1azR3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mW1E7V3DZozpxvV8vp/giphy.gif" alt="">
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Ynh5YWJkY2kzdGZxYnZ3OGNnYm4yaGJmZmttdmV3NDd4dWx1azR3aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/afKj5kgrSeQ1Uia4ko/giphy.gif" alt="">
+<img class="img_gal" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eG45Ym1ydWhjczd4aTgzZWxrczJmamo4bXk4aGZwdDZidzAxbWduaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/oLN5gJomNr0AJHuZxH/giphy.gif" alt="">
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dzcwZHFzdjQwNzE5bzgyMHR1ZGczZXB2bmM1ZW1rbzllNnFuaTJlMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/EiDrpciYFlwQLoL2Oe/giphy.gif" alt="">
+
+</section>
+
+
+
+
+<section id="purchase">
+    <h1 class="formheading">Purchase Game</h1>
+
+    <form class="purchaseform">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number">
+
+        <label>Select Payment Method</label>
+
+        <select>
+
+            <option>Card</option>
+            <option>Cash</option>
+            <option>UPI</option>
+            <option>Net Banking</option>
+
+        </select>
+
+        <button class="submitbtn">Purchase Now</button>
+
+    </form>
+</section>
+
+
+<section class="foot" id="contact">
+<img src="https://stratplays.com/wp-content/uploads/2025/03/image-3.jpeg" alt="">
+<div class="items">
+    <h1>Sponsors</h1>
+    <ul>
+        <li><a href="https://www.redbulls.com">www.redbulls.com</a></li>
+        <li><a href="https://www.iqoo.com">www.iqoo.com</a></li>
+        <li><a href="https://www.esports.com">www.esports.com</a></li>
+        <li><a href="https://www.mountaindew.com">www.mountaindew.com</a></li>
+        <li>and many more...</li>
+    </ul>
+
+</div>
+<div class="items">
+
+    <h1>Follow Us</h1>
+    <ul>
+        <li><i class="fa-brands fa-square-instagram" style="color: rgb(172, 47, 203);"></i><a href="https://www.instagram.com">Instagram</a></li>
+        <li><i class="fa-brands fa-whatsapp" style="color: rgb(34, 211, 115);"></i><a href="https://www.whatsapp.com">Whatsapp</a></li>
+        <li><i class="fa-brands fa-twitter" style="color: rgb(29, 161, 242);"></i><a href="https://www.twitter.com">Twitter</a></li>
+        <li><i class="fa-brands fa-youtube" style="color: rgb(255, 0, 0);"></i><a href="https://www.youtube.com">YouTube</a></li>
+        <li><i class="fa-brands fa-facebook" style="color: rgb(59, 89, 152);"></i><a href="https://www.facebook.com">Facebook</a></li>
+    </ul>
+
+</div>
+
+<div class="items">
+
+    <h1>Contact Us</h1>
+<ul>
+
+    <li>
+        <i class="fa-solid fa-envelope" style="color: rgb(247, 247, 247);"></i>
+        <a href="#">Email</a>
+    </li>
+
+    <li>
+        <i class="fa-solid fa-phone" style="color: rgb(3, 15, 241);"></i>
+        <a href="#">Phone</a>
+    </li>
+
+    <li>
+        <i class="fa-solid fa-house" style="color: rgb(11, 226, 57);"></i>
+        <a href="#">Address</a>
+    </li>
+
+    <li>
+        <i class="fa-brands fa-discord" style="color: rgb(60, 17, 167);"></i>
+        <a href="https://www.discord.com">Discord</a>
+    </li>
+
+</ul>
+
+</div>
+
+
+
+
+</section>
+
+    <script>
+        document.querySelectorAll('.orderbtn').forEach(function(button) {
+            button.addEventListener('click', function() {
+                location.hash = 'purchase';
+            });
+        });
+    </script>
+</body>
+</html>
