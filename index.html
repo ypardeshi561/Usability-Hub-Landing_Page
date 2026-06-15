@@ -6,19 +6,60 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Landing Page</title>
+        <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
         <link rel="stylesheet" href="style.css">
     </head>
+
+    <a href="#contact" class="contact-icon">
+    <i class="fa-solid fa-headset"></i>
+</a>
+
    <body>
-            <!-- top banner -->
+          <div class="top-banner">
+    <div class="container">
 
-            <div class="top-banner">
-                <div class="container">
+        <div id="bannerCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2000">
 
-                    <div class="small-bold-text banner-text"><i class="fa-solid fa-moon"></i>New to Usability HUB: Open and Closed card sorting</div>
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="small-bold-text banner-text">
+                        <i class="fa-solid fa-moon"></i>
+                        New to Usability HUB: Open and Closed card sorting
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="small-bold-text banner-text">
+                        <i class="fa-solid fa-star"></i>
+                        Learn modern UI/UX design techniques
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="small-bold-text banner-text">
+                        <i class="fa-solid fa-fire"></i>
+                        Build responsive websites with Bootstrap
+                    </div>
                 </div>
 
             </div>
+
+        </div>
+
+    </div>
+</div>
 
             <!-- navigation -->
             <nav>
@@ -29,19 +70,20 @@
                     </a>
                     <div class="nav-links">
                         <ul class="flex">
-                            <li><a href="harsh.html" class="hover-link">Products</a></li>
-                            <li><a href="#" class="hover-link">Customers</a></li>
-                            <li><a href="#" class="hover-link">Pricing</a></li>
-                            <li><a href="#" class="hover-link">Resource</a></li>
-                            <li><a href="signin.html" class="hover-link secondary-button">Sign in</a></li>
-                            <li><a href="signup.html" class="hover-link  primary-button">Sign up</a></li>
+                            <li><a href="#home" class="hover-link">Home</a></li>
+                            <li><a href="#pricing" class="hover-link">Pricing</a></li>
+                            <li><a href="#features" class="hover-link">Features</a></li>
+                            <li><a href="#examples" class="hover-link">Examples</a></li>
+                            <li><a href="#contact" class="hover-link">Contact</a></li>
+                            <li><a href="#signin" class="hover-link secondary-button">Sign in</a></li>
+                            <li><a href="#signup" class="hover-link  primary-button">Sign up</a></li>
                         </ul>
                 </div>
                 </div>
             </nav>
 
             <!-- header section -->
-            <header>
+            <header id="home">
                 <div class="container header-section flex">
 
                     <div class="header-left">
@@ -55,39 +97,77 @@
                 </div>
             </header>
             
-            <!-- companies section -->
-            <section class="companies-section">
-                <div class="container">
-                    <div class="small-bold-text companies-header">Trusted by companies like</div>
-                    <div class="logos flex">
+           <!-- COMPANIES SECTION -->
 
-    <img class="logo"
-    src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
-    alt="Amazon">
+<section id="companies" class="companies-section">
 
-    <img class="logo"
-    src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
-    alt="Google">
+    <div class="container">
 
-    <img class="logo"
-    src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
-    alt="Apple">
+        <div class="small-bold-text companies-header">
+            Trusted by companies like
+        </div>
 
-  <img class="logo"
-src="./assets/infobeans.png"
-alt="NCP Symbol">
+        <!-- LOGO SLIDER -->
 
-    <img class="logo"
-    src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
-    alt="Microsoft">
+        <div class="logo-slider">
 
-</div>
+            <div class="logo-track">
 
-                </div>
-            </section>
+                <!-- LOGOS -->
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+                alt="Amazon">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+                alt="Google">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+                alt="Apple">
+
+                <img class="logo"
+                src="./assets/infobeans.png"
+                alt="InfoBeans">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft">
+
+
+                <!-- DUPLICATE FOR SMOOTH LOOP -->
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
+                alt="Amazon">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+                alt="Google">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
+                alt="Apple">
+
+                <img class="logo"
+                src="./assets/infobeans.png"
+                alt="InfoBeans">
+
+                <img class="logo"
+                src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"
+                alt="Microsoft">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
             <!-- features section -->
-            <section class="features-section">
+            <section id="features" class="features-section">
             <div class="container">
                 <div class="features-header">
                     <h2>Your user research swiss Army knife</h2>
@@ -190,7 +270,7 @@ alt="NCP Symbol">
 
             
                 <!-- examples section -->
-              <section class="examples-section">
+              <section id="examples" class="examples-section">
 
                 <div class="container">
                     <div class="examples-header flex">
@@ -227,12 +307,121 @@ alt="NCP Symbol">
                 <div class="container flex cta-section-container">
                     <h2>Start Testing Today</h2>
                     <p>Take the guesswork out of decisions</p>
-                    <a href="#" class="primary-button">Get Started</a>
+                    <a href="https://www.lyssna.com/" class="primary-button">Get Started</a>
                 </div>
               </section>
 
+              <!-- PRICING SECTION -->
+
+<section id="pricing" class="pricing-section">
+
+    <div class="container">
+
+        <div class="pricing-header">
+
+            <h2>Simple Pricing</h2>
+
+            <p>
+                Choose the perfect plan for your team.
+            </p>
+
+        </div>
+
+        <div class="pricing-area flex">
+
+            <!-- CARD 1 -->
+
+            <div class="pricing-card">
+
+                <h3>Free</h3>
+
+                <h1>$0<span>/month</span></h1>
+
+                <p>
+                    Perfect for beginners exploring user research.
+                </p>
+
+                <a href="#" class="primary-button">
+                    Get Started
+                </a>
+
+                <ul>
+
+                    <li>✔ Unlimited quick studies</li>
+
+                    <li>✔ 3 team members</li>
+
+                    <li>✔ Basic analytics</li>
+
+                </ul>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="pricing-card active-price">
+
+                <h3>Pro</h3>
+
+                <h1>$49<span>/month</span></h1>
+
+                <p>
+                    Best for growing teams and professionals.
+                </p>
+
+                <a href="#" class="primary-button">
+                    Start Free Trial
+                </a>
+
+                <ul>
+
+                    <li>✔ Unlimited studies</li>
+
+                    <li>✔ Advanced analytics</li>
+
+                    <li>✔ Priority support</li>
+
+                </ul>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="pricing-card">
+
+                <h3>Enterprise</h3>
+
+                <h1>Custom</h1>
+
+                <p>
+                    Tailored solutions for large organizations.
+                </p>
+
+                <a href="#" class="primary-button">
+                    Contact Sales
+                </a>
+
+                <ul>
+
+                    <li>✔ Dedicated manager</li>
+
+                    <li>✔ Unlimited seats</li>
+
+                    <li>✔ Premium security</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+              
+
               <!-- footer section -->
-              <footer>
+              <footer id="">
                     <div class="container flex footer-container">
                         <a href="#" class="company-logo">
                             <img src="./assets/foundation.png" alt="logo">
@@ -241,7 +430,7 @@ alt="NCP Symbol">
                         <div class="link-column flex">
                             <h4>Product</h4>
                             <a href="#" class="hover-link">Overview</a>
-                            <a href="harsh.html" class="hover-link">Harsh Thakar's Gamin website</a>
+                            <a href="harsh.html" class="hover-link">Harsh Thakar's Gaming website</a>
                             <a href="" class="hover-link">Pricing</a>
                         </div>
 
@@ -261,6 +450,75 @@ alt="NCP Symbol">
                     </div>
               </footer>
 
+              <!-- CONTACT SECTION -->
+
+<section id="contact" class="contact-section">
+
+    <div class="container contact-container flex">
+
+        <!-- LEFT -->
+
+        <div class="contact-left">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Have questions, feedback, or business inquiries?
+                We'd love to hear from you.
+            </p>
+
+            <div class="contact-details">
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    UsabilityHub@gmail.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +91 7218223636
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Baramati, India
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="contact-right">
+
+            <form>
+
+                <input
+                type="text"
+                placeholder="Enter your name">
+
+                <input
+                type="email"
+                placeholder="Enter your email">
+
+                <textarea
+                rows="5"
+                placeholder="Write your message"></textarea>
+
+                <button type="submit"
+                class="primary-button">
+                Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
         <div class="sub-footer">
             <div class="container flex subfooter-container">
 
@@ -273,6 +531,80 @@ alt="NCP Symbol">
                 </div>
 
             </div>
+
+            <!-- SIGN IN POPUP -->
+
+<div id="signin" class="popup">
+
+    <div class="popup-content signin-box">
+
+        <a href="#" class="close-btn">&times;</a>
+
+        <h1>Sign In</h1>
+
+        <form>
+
+            <label>Email</label>
+
+            <input
+            type="email"
+            placeholder="Enter your email">
+
+            <label>Password</label>
+
+            <input
+            type="password"
+            placeholder="Enter your password">
+
+            <input type="submit" value="Sign In">
+
+            <input type="reset" value="Forget Password">
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- SIGN UP POPUP -->
+
+<div id="signup" class="popup">
+
+    <div class="popup-content signup-box">
+
+        <a href="#" class="close-btn">&times;</a>
+
+        <h1>Sign Up</h1>
+
+        <form>
+
+            <label>Username</label>
+
+            <input
+            type="text"
+            placeholder="Enter username">
+
+            <label>Email</label>
+
+            <input
+            type="email"
+            placeholder="Enter your email">
+
+            <label>Password</label>
+
+            <input
+            type="password"
+            placeholder="Enter password">
+
+            <input type="submit" value="Sign Up">
+
+            <input type="reset" value="Reset">
+
+        </form>
+
+    </div>
+
+</div>
 
         </div>
 
